@@ -396,6 +396,7 @@ Dates are the publication dates of the [GitHub releases](https://github.com/cybe
 <!-- praetor-release-history:start -->
 | Release | Date | Major features and changes |
 | --- | --- | --- |
+| [v0.6.5](https://github.com/cyber-godzilla/praetor/releases/tag/v0.6.5) | 2026-12-06 | Fix release publishing when a release summary contains an apostrophe or quotation mark. Includes the WebSocket-first fallback to TEC's legacy TCP service when WebSocket is unavailable. |
 | [v0.6.3](https://github.com/cyber-godzilla/praetor/releases/tag/v0.6.3) | 2026-11-26 | Fix reconnect selecting a custom tab instead of All when custom views are configured. Add live controls for script action delays and minimum command intervals, with temporary queue timing diagnostics for troubleshooting. |
 | [v0.6.2](https://github.com/cyber-godzilla/praetor/releases/tag/v0.6.2) | 2026-11-01 | Deliver Lua `notify()` alerts to the configured Discord webhook when script notifications, Discord delivery, and the Discord script category are enabled, matching the existing desktop and PraetorScript behavior. |
 | [v0.6.1](https://github.com/cyber-godzilla/praetor/releases/tag/v0.6.1) | 2026-10-31 | Add independent enable and disable controls for trusted local script directories while preserving their configured order, and keep the desktop and mobile settings experience visually stable with consistently sized, internally scrolling dialogs. |
