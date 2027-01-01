@@ -1,6 +1,6 @@
 ---
-title: "Bio Kered"
-category: "Character Bios"
+title: Bio Kered
+category: Character Bios
 parent: character-bios
 ---
 
@@ -11,17 +11,13 @@ parent: character-bios
 
 **First Speaker of the Traevant, Champion of Helia, Father to Quail. Defender of the Republic.**
 
-The Traevant Bear, long time spokesperson for the betterment of [Vet](/town-of-vetallun/). Kered is well known to all, he most likely saved you at least once or twice. Warden of the woods, Kered has brought his Traevant to battle against the many clans of the bandit plague. 
-Kered holds grudges, avoids the city due to long standing constable abusing laws, his view of right and wrong, has always been simple, defend the weak, destroy the abusers.
+The Traevant Bear, long time spokesperson for the betterment of [Vet](/town-of-vetallun/) Kered is known for being grumpy, over-protective and disgust for those who litter.
 
-Kered doesn't understand why people continue to litter his woods.
+Kered has defended the republic for countless years against all sorts of bad dancers, from cineran invaders to bandit warlords. Once named centurion of the legion as the acting centurion was missing in action, freed the Traevant from any chains controlling the Traevant.
 
-Kered for years hated the [Legio](/legio/), with the current leadership, he holds Aurik in high regard and has worked many times to defend [Monlon](/city-of-monlon/).
+Kered mostly sticks to himself now while defending the road, and woods from those that would destroy it.
 
-Kered did not sink [Fran](/town-of-franlius/). That was a lie.
+Well known for bad puns, random stupid comments and trying to bring cheer to the republic. 
 
-Savior of the [Allendes](/political-factions/#Allende), Kered has saved several of them on the road from bandits, they seem to like to get impaled by spears.
+Hates salmon, ducks, enjoys flooding major cities as well as throwing trout.
 
-Long live the trout, destroy the salmon heretics.
-
-"Redeemer"
