@@ -1,6 +1,6 @@
 ---
-title: "Shields Guide"
-category: "Skills & Combat"
+title: Shields Guide
+category: Skills & Combat
 parent: shields
 ---
 
@@ -100,13 +100,24 @@ To understand how much damage your shield has taken, you can INSPECT it. It will
 
 #### Shield Absorption Rate
 
-A rank of **1 signifies the best** in this category. **(FURTHER TESTING NEEDED)**
+Approximate absorb rate for attacks that can be absorbed by the shield. Actual overall absorb rate is usually lower, because not all attacks can be absorbed by a shield (how much lower depends on the type of weapon your enemies use).
 
-| Weapon | Absorption Rate | Absorption  Rank |
+| Weapon | Absorption Rate |
 | --- | ---: | --- |
-| Round Shield w/ Metal Boss | 0% |  |
-| Iron Round Shield | 0% |  |
-| Triangular Metal Shield | 0% |  |
+| Round Shield w/ Metal Boss | 0% | 
+| Iron Round Shield | 0% |  
+| Triangular Metal Shield | 0% |  
+| Iron Buckler | ~5% |  
+| Square Shield w/ Metal Boss | ~5% |  
+| Bronze Buckler | ~10% |  
+| Wooden Buckler | ~10% |  
+| Reed Shield | ~10% |  
+| Wooden Round Shield | ~10% |  
+| Towering Shield w/ Metal Reinforcements | ~10% |  
+| Oval Shield | ~15-20% |  
+| Wall Shield | ~20-25% |  
+| Hide Shield | ~30% |  
+| Wooden Debris Shield | ~40-45% |  
 
 
 #### Shield Speed
